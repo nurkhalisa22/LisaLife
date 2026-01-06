@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Homepage</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: #0c1c2c;
+            color: white;
+        }
+
+        /* NAVIGATION */
+        header{
+            width: 100%;
+            padding: 20px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+        }
+
+        header .logo{
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 18px;
+        }
+
+        nav a:hover{
+            color: #00c8ff;
+        }
+
+        /* HOME SECTION */
+        .home{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 150px 80px;
+        }
+
+        .text-box h1{
+            font-size: 50px;
+            color: #00eaff;
+        }
+
+        .role span{
+            color: #00eaff;
+        }
+
+        .welcome-text {
+            margin-bottom: 20px; 
+        }
+
+        .social-icons img{
+            width: 35px;
+            margin-bottom: 25px;
+            filter: drop-shadow(0 0 5px #00eaff);
+            cursor: pointer;
+        }
+
+        .btn{
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: #00eaff;
+            color: black;
+            border-radius: 25px;
+            font-weight: bold;
+            text-decoration: none;
+            box-shadow: 0 0 15px #00eaff;
+        }
+
+        /* IMAGE + GLOW */
+        .glow-circle{
+            height: 300px;
+            width: 300px;
+            border-radius: 50%;
+            padding: 8px;
+            background: linear-gradient(45deg, #00eaff, #00ffaa);
+            box-shadow: 0 0 40px #00eaff;
+        }
+
+        .glow-circle img{
+            height: 100%;
+            width: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 8px;
+        }
+
+        .social-icons a {
+            text-decoration: none;
+        }
+
+        .social-icons img {
+            display: block;   
+        }
+
+        .social-icons::before,
+        .social-icons::after {
+            content: none !important;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<header>
+    <h2 class="logo">Khalisa</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="family.html">Family</a>
+        <a href="education.html">Education</a>
+        <a href="hobby.html">Hobby</a>
+        <a href="experience.html">Experience</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+</header>
+
+
+    <section class="home">
+        <div class="text-box">
+            <h3>Hello, It's Me</h3>
+            <h1>Nur Khalisa</h1>
+            <h3 class="role">And I am a student of <span>Diploma in Information Management</span></h3>
+            <p class="welcome-text">Welcome to my first ever website!</p>
+
+
+            <div class="social-icons">
+                <a href="https://www.instagram.com/nurkhlysa._" target="_blank">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png">
+                </a>
+
+                <a href="https://www.tiktok.com/@me.lysaaa" target="_blank">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3046/3046125.png">
+                </a>
+            </div>
+
+
+            <a href="biodata.html" class="btn">More About Me</a>
+        </div>
+
+        <div class="image-box">
+            <div class="glow-circle">
+                <img src="images/photo_2025-11-26_18-21-49.jpg" alt="Profile">
+            </div>
+        </div>
+    </section>
+
+</body>
+</html> 

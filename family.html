@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: #0c1c2c;
+            color: #e8f9ff; 
+        }
+
+        /* NAVIGATION */
+        header{
+            width: 100%;
+            padding: 20px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            backdrop-filter: blur(6px);
+            z-index: 10;
+        }
+
+        header .logo{
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 18px;
+            transition: .3s;
+        }
+
+        nav a:hover{
+            color: #00eaff;
+        }
+
+        .family-caption-center{
+            margin-top: 15px;
+            font-size: 15px;
+            font-style: italic;
+            color: #d6f6ff;
+            text-align: center;
+        }
+
+        .family-audio{
+            margin-top: 15px;
+            text-align: center;
+        }
+
+         .family-audio audio{
+            width: 220px;   
+            height: 32px; 
+        }
+
+         /* --- SQUARE GLOW FRAME --- */
+         .glow-square {
+            width: 300px;
+            height: 350px;
+            border-radius: 20px;
+            padding: 8px;
+            background: linear-gradient(45deg, #00eaff, #00ffaa);
+            box-shadow: 0 0 40px #00eaff;
+        }
+
+         .glow-square img {
+            width: 100%;
+            height: 100%;
+            border-radius: 15px;
+            object-fit: cover;
+        }
+
+         /* layout 3 gambar */
+         .square-grid {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 60px;
+            padding-bottom: 20px;
+        }
+ 
+         .family-description {
+            max-width: 900px;
+            margin: 20px auto 80px auto;
+            color: #d6f6ff;
+            font-size: 15px;
+            line-height: 1.7;
+            text-align: center;  
+        }
+
+         .family-description p {
+            margin-bottom: 18px;
+        }
+        
+         .sibling-glow {
+            width: 240px;
+            height: 300px;
+            padding: 6px;
+            border-radius: 18px;
+            background: linear-gradient(45deg, #00eaff, #00ffaa);
+            box-shadow: 0 0 30px #00eaff;
+        }
+
+         .sibling-glow img {
+            width: 100%;        
+            height: 100%;       
+            object-fit: cover;  
+            border-radius: 12px; 
+        }
+
+         /* SIBLING CARD */
+         .sibling-card {
+            width: 240px;
+        }
+
+         .siblings-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 80px;
+            flex-wrap: wrap;
+        }
+
+         .sibling-card {
+            text-align: center;
+            color: #d6f6ff;
+        }
+
+         .sibling-info {
+            margin-top: 15px;
+            list-style-type: disc;
+            text-align: left;
+            padding-left: 25px;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h2 class="logo">Khalisa</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="family.html">Family</a>
+        <a href="education.html">Education</a>
+        <a href="hobby.html">Hobby</a>
+        <a href="experience.html">Experience</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+</header>
+
+<section style="padding-top:120px; text-align:center;">
+    <h1 style="color:#00eaff; margin-bottom:20px; text-shadow:0 0 20px #00eaff; font-style: italic;">
+    My Beloved Family <span style="color:red;">❤</span>
+    </h1>
+
+
+    <div class="square-grid">
+        <div class="glow-square">
+            <img src="images/photo_family1.jpg" alt="Photo 1">
+        </div>
+
+        <div class="glow-square">
+            <img src="images/photo_family2.jpg" alt="Photo 2">
+        </div>
+
+    </div>
+
+<p class="family-caption-center">
+    “Family where life begins and love never ends.”
+</p>
+
+<div class="family-audio">
+    <audio controls>
+        <source src="audio/silent-stars-above-us-454287.mp3" type="audio/mpeg">
+    </audio>
+</div>
+
+
+<div class="family-description">
+ <p>
+    My father's name is Mohd Asfairusahril bin Subagia, and he was born on 25 July 1976. He was raised in Tanjong Karang, Selangor.
+    My father pursued a Diploma in Business Studies at UiTM Arau and later continued his studies in Bachelor of Accountancy at UiTM Shah Alam.
+    Until today, my father works as an Executive Officer at the PERKESO branch in Teluk Intan, Perak. My father is a hardworking and disciplined person who always ensures that my siblings and I prioritize our education. 
+</p>
+
+ <p>
+    My mother's name is Norasikin binti Maslan, and she was born on 15 March 1980. She was raised in Sungai Besar, Selangor. 
+    My mother works as a clerk in charge of the filing room at JKR Sabak Bernam.
+    My mother will cook delicious meals whenever I come home for semester breaks or study week. She is someone who always taught me and my siblings 
+    to always be grateful in life.
+ </p>
+</div>
+
+<h2 style="text-align:center; color:#00eaff; margin-bottom:40px; text-shadow:0 0 15px #00eaff;">
+    My Siblings ✨
+
+</h2>
+
+
+<div class="siblings-container">
+
+    <div class="sibling-card">
+        <div class="sibling-glow">
+            <img src="images/photo_aqil.jpg" alt="Sibling 1">
+        </div>
+        <ul class="sibling-info">
+            <li><strong>Name: Muhammad Aqil Zikri</strong> </li>
+            <li><strong>Date of Birth: 26 September 2007</strong> </li>
+            <li><strong>Hobby: Playing Football</strong> </li>
+        </ul>
+    </div>
+
+    <div class="sibling-card">
+        <div class="sibling-glow">
+            <img src="images/photo_mira.jpg" alt="Sibling 2">
+        </div>
+        <ul class="sibling-info">
+            <li><strong>Name: Nur Aisha Amira</strong> </li>
+            <li><strong>Date of Birth: 10 January 2012</strong> </li>
+            <li><strong>Hobby: Watching Alif Irfan Youtube</strong> </li>
+        </ul>
+    </div>
+
+    <div class="sibling-card">
+        <div class="sibling-glow">
+            <img src="images/photo_alifirfan.jpg" alt="Sibling 3">
+        </div>
+        <ul class="sibling-info">
+            <li><strong>Name: Muhammad Alif Irfan</strong> </li>
+            <li><strong>Date of Birth: 12 September 2015</strong> </li>
+            <li><strong>Hobby: Playing football games</strong> </li>
+        </ul>
+    </div>
+
+</div>
+</section>
+
+</body>
+</html>

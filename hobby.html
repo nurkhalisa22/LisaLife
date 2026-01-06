@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobby</title>
+
+    <style>
+        /* RESET */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* BODY */
+        body{
+            background: #0c1c2c;
+            color: white;
+        }
+
+        /* NAVIGATION */
+        header{
+            width: 100%;
+            padding: 20px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            background: rgba(12, 28, 44, 0.9);
+        }
+
+        header .logo{
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 18px;
+        }
+
+        nav a:hover{
+            color: #00c8ff;
+        }
+
+        /* HOBBY SECTION */
+        .hobby-section{
+            padding: 150px 80px 80px;
+        }
+
+        .hobby-title{
+            text-align: center;
+            font-size: 36px;
+            font-style: italic;
+            color: #00eaff;
+            margin-bottom: 40px;
+            text-shadow: 0 0 15px #00eaff;
+        }
+
+        .hobby-grid{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .hobby-card{
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+            transition: 0.3s;
+        }
+
+        .hobby-card:hover{
+            transform: translateY(-8px);
+        }
+
+        .hobby-card img{
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .hobby-content{
+            padding: 18px;
+            color: #333;
+        }
+
+        .hobby-content h3{
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+
+        .hobby-content p{
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* QUOTE */
+        .hobby-quote{
+            margin-top: 60px;
+            text-align: center;
+            font-style: italic;
+            color: #d6f6ff;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h2 class="logo">Khalisa</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="biodata.html">Biodata</a>
+            <a href="family.html">Family</a>
+            <a href="education.html">Education</a>
+            <a href="hobby.html">Hobby</a>
+            <a href="experience.html">Experience</a>
+            <a href="gallery.html">Gallery</a>
+        </nav>
+    </header>
+
+    <section class="hobby-section">
+
+    <h1 class="hobby-title">My Hobbies 💕</h1>
+
+    <div class="hobby-grid">
+
+        <div class="hobby-card">
+            <img src="images/cafe.jpg" alt="Cafe Hunting">
+            <div class="hobby-content">
+                <h3>Cafe Hunting ☕</h3>
+                <p>
+                    Cafe hunting is one of my favorite hobbies as I explore new places, enjoy good coffee, and appreciate the atmosphere.
+                </p>
+            </div>
+        </div>
+
+        <div class="hobby-card">
+            <img src="images/lengloinovel.jpg" alt="Horror Fiction Novels">
+            <div class="hobby-content">
+                <h3>Reading Horror Fiction Novels 📖</h3>
+                <p>
+                    Reading horror fiction novels is my way of getting lost in a different world.
+                </p>
+            </div>
+        </div>
+
+        <div class="hobby-card">
+            <img src="images/grayman.jpg" alt="Watching Movies">
+            <div class="hobby-content"> 
+                <h3>Watching Movies 🎬</h3>
+                <p>
+                    During my free time, I enjoy watching action and thriller movies, usually on Netflix. One of my favorite movies is The Gray Man.
+                </p>
+            </div>
+        </div>
+
+        <div class="hobby-card">
+            <img src="images/dramapartnersforjustice.jpg" alt="Watching K-Dramas">
+            <div class="hobby-content">
+                <h3>Watching K-Dramas 📺</h3>
+                <p>
+                    I enjoy watching Korean dramas, especially in the law, action, thriller, and medical genres.
+                </p>
+            </div>
+        </div>
+
+        <div class="hobby-card">
+            <img src="images/pantaipenang.jpg" alt="Taking Pictures">
+            <div class="hobby-content">
+                <h3>Taking Pictures 📸</h3>
+                <p>
+                    Each photograph is a moment frozen in time, reminding me of places, feelings, and experiences.
+                </p>
+            </div>
+        </div>
+
+        <div class="hobby-card">
+            <img src="images/lattezus.jpg" alt="Coffee Appreciation">
+            <div class="hobby-content">
+                <h3>Coffee Appreciation ❤️</h3>
+                <p>
+                    I enjoy drinking coffee, especially while doing assignments, because it gives me energy and helps me stay focused.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <p class="hobby-quote">
+        “The things I love doing remind me to slow down, enjoy the moment, and appreciate life’s little happiness.”
+    </p>
+
+    </section>
+
+</body>
+</html>

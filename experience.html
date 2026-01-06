@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience</title>
+
+    <style>
+        /* RESET */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* BODY */
+        body{
+            background: #0c1c2c;
+            color: white;
+        }
+
+        /* NAVIGATION */
+        header{
+            width: 100%;
+            padding: 20px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            background: rgba(12, 28, 44, 0.9);
+        }
+
+        header .logo{
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 18px;
+        }
+
+        nav a:hover{
+            color: #00c8ff;
+        }
+
+        /* ================= EXPERIENCE CONTENT ================= */
+
+         .experience-section{
+            padding: 140px 80px 80px;
+        }
+
+         .experience-title{
+            text-align: center;
+            font-size: 40px;
+            font-style: italic;
+            font-weight: 600;
+            color: #00eaff;
+            margin-bottom: 45px;
+
+            text-shadow:
+                0 0 8px rgba(0,234,255,0.6),
+                0 0 18px rgba(0,234,255,0.4);
+        }
+
+         /* WHITE CONTENT BOX */
+         .experience-box{
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 30px;
+            color: #0c1c2c;
+        }
+
+        /* IMAGE GRID */
+         .experience-images{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+         .experience-images img{
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        /* TEXT CONTENT */
+         .experience-text h3{
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+         .experience-text hr{
+            border: none;
+            height: 2px;
+            background: #0c1c2c;
+            width: 80px;
+            margin-bottom: 15px;
+        }
+
+         .experience-text p{
+            font-size: 15px;
+            line-height: 1.7;
+            color: #333;
+        }
+
+         /* RESPONSIVE */
+         @media (max-width: 900px){
+         .experience-box{
+             grid-template-columns: 1fr;
+        }
+
+         .experience-images{
+            grid-template-columns: 1fr 1fr;
+        }
+        }
+
+         .experience-heading{
+            display: inline-block;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+
+            border-bottom: 3px solid #0c1c2c;
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        /* ================= EXPERIENCE VIDEO STYLE ================= */
+
+         .experience-video{
+            margin-top: 35px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+         .experience-video video{
+            width: 65%;
+            max-width: 560px;
+            height: 315px;          
+            object-fit: cover;     
+            border-radius: 14px;
+            background: #000;
+        }
+
+        .video-caption{
+            margin-top: 14px;
+            max-width: 750px;
+            font-size: 15px;
+            color: #d6f6ff;
+            font-style: italic;
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h2 class="logo">Khalisa</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="biodata.html">Biodata</a>
+            <a href="family.html">Family</a>
+            <a href="education.html">Education</a>
+            <a href="hobby.html">Hobby</a>
+            <a href="experience.html">Experience</a>
+            <a href="gallery.html">Gallery</a>
+        </nav>
+    </header>
+
+    <section class="experience-section">
+
+        <h1 class="experience-title">My Experience✨</h1>
+
+        <div class="experience-box">
+
+            <!-- LEFT : IMAGES -->
+            <div class="experience-images">
+                <img src="images/lastday.jpg" alt="Experience 1">
+                <img src="images/selfieharimerdeka.jpg" alt="Experience 2">
+                <img src="images/lisakerja.jpg" alt="Experience 3">
+                <img src="images/morningviewjkr.jpg" alt="Experience 4">
+            </div>
+
+            <!-- RIGHT : TEXT -->
+            <div class="experience-text">
+                <h3 class="experience-heading">
+                Internship at Jabatan Kerja Raya Daerah Sabak Bernam
+                </h3>
+
+                <p>
+                   Throughout my eight weeks of industrial training at Jabatan Kerja Raya (JKR) Daerah Sabak Bernam,
+                   I have gained many meaningful experiences that helped me understand the real working environment,
+                   especially in the field of information management. The industrial training allowed me to apply the knowledge I learned in class to actual office tasks.
+                   Besides that, this industrial training also helped me grow in terms of communication, teamwork, and self-confidence.
+                   I learned how to interact professionally with the staff and other intern colleagues, manage my time effectively, and complete tasks within deadlines
+                   that were given by my supervisor. Other than that, taking part in various programs and events also improved my creativity and allowed me to work
+                   closely with others as a team.
+                </p>
+            </div>
+
+        </div>
+
+            <!-- ================= EXPERIENCE VIDEO ================= -->
+            <div class="experience-video">
+
+            <video controls>
+                <source src="video/convoyjkr.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+            <p class="video-caption">
+                The Jalur Gemilang Voyage and Motorcycle Convoy Program was participated
+                by JKR Sabak Bernam staff to celebrate the 2025 Independence Day and was held at Pantai Redang, Sekinchan on 9 August 2025. 
+            </p>
+
+            </div>
+    </section>
+
+</body>
+</html>
+            

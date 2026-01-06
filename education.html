@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education</title>
+
+    <style>
+        /* RESET */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* BODY */
+        body{
+            background: #0c1c2c;
+            color: white;
+        }
+
+        /* NAVIGATION */
+        header{
+            width: 100%;
+            padding: 20px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            background: rgba(12, 28, 44, 0.9);
+        }
+
+        header .logo{
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 18px;
+        }
+
+        nav a:hover{
+            color: #00c8ff;
+        }
+
+        /* BUTTON */
+        .btn{
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 22px;
+            background: #00eaff;
+            color: black;
+            border-radius: 25px;
+            font-weight: bold;
+            text-decoration: none;
+            box-shadow: 0 0 15px #00eaff;
+        }
+
+        .edu-container{
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .edu-card{
+            background: white;
+            color: black;
+            width: 320px;
+            padding: 25px;
+            padding-top: 30px;
+            border-radius: 20px;
+            text-align: center;
+
+            /* GLOW EFFECT */
+            box-shadow:
+                0 0 25px rgba(0, 255, 200, 0.5),
+                0 0 50px rgba(0, 255, 200, 0.3);
+
+
+            transition: 0.3s ease;
+        }
+        
+        .edu-card:hover{
+            transform: translateY(-10px);
+            box-shadow:
+                0 0 30px rgba(0, 234, 255, 0.6),
+                0 0 60px rgba(0, 234, 255, 0.4);
+        }
+
+        .edu-card img{
+            width: 100%;
+            max-width: 180px;  
+            height: auto;
+            margin: 0 auto 20px;
+            display: block;
+        }
+
+
+        .edu-card h3{
+            margin-bottom: 10px;
+        }
+
+        .edu-card p{
+            font-size: 14px;
+            margin: 6px 0;
+        }
+
+        .edu-card ul{
+            text-align: left;
+            margin-top: 10px;
+            padding-left: 20px;
+            font-size: 14px;
+        }
+
+        .edu-title{
+            font-style: italic;
+            font-size: 32px;       
+            color: #00eaff;
+            text-align: center;
+            margin-top: 60px;
+            margin-bottom: 20px;   
+
+            text-shadow:
+                0 0 4px rgba(0, 234, 255, 0.6),
+                0 0 10px rgba(0, 234, 255, 0.4);
+        }
+
+        /* EDUCATION SECTION */
+        .education{
+            padding-top: 60px;      
+            padding-left: 80px;
+            padding-right: 80px;
+            padding-bottom: 70px;
+        }  
+
+        .edu-quote-section{
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .edu-quote-section p{
+            font-size: 16px;
+            font-style: italic;
+            color: #d6f6ff;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        .edu-quote-section span{
+            display: block;
+            margin-top: 10px;
+            font-size: 14px;
+            color: #00eaff;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h2 class="logo">Khalisa</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="biodata.html">Biodata</a>
+            <a href="family.html">Family</a>
+            <a href="education.html">Education</a>
+            <a href="hobby.html">Hobby</a>
+            <a href="experience.html">Experience</a>
+            <a href="gallery.html">Gallery</a>
+        </nav>
+    </header>
+
+    <!-- EDUCATION -->
+<section class="education">
+
+    <h1 class="edu-title">
+         Education Journey 🎓
+    </h1>
+
+    <div class="edu-container">
+
+        <!-- PRIMARY SCHOOL -->
+        <div class="edu-card">
+            <img src="images/sksu.jpg" alt="sk seri utama picture">
+
+            <h3>SK Seri Utama, Sungai Besar</h3>
+
+            <p><strong>Years:</strong> 2011 – 2016</p>
+            <p><strong>Graduated:</strong> 2016</p>
+            <p><strong>UPSR Results:</strong> 1A 1B 3C</p>
+
+            <p><strong>Skills Learned:</strong></p>
+            <ul class="skills-list">
+                <li>Basic Literacy (Reading and Writing)</li>
+                <li>Numeracy Skills</li>
+                <li>Listening and Following Instructions</li>
+                <li>Teamwork</li>
+            </ul>
+
+            <a href="https://www.facebook.com/skseriutama/"
+               target="_blank" class="btn">
+               View Facebook 📘
+            </a>
+        </div>
+
+        <div class="edu-card">
+            <img src="images/kafa.jpg" alt="kafa integrasi al ehsaniah picture">
+
+            <h3>KAFA Integrasi Al Ehsaniah</h3>
+
+            <p><strong>Years:</strong> 2011 – 2016</p>
+            <p><strong>Graduated:</strong> 2016</p>
+            <p><strong>UPKK Results:</strong> 7A 1C</p>
+            <p><strong>PSRA Results:</strong> Mumtaz</p>
+
+            <p><strong>Skills Learned:</strong></p>
+            <ul class="skills-list">
+                <li>Basic Islamic Knowledge</li>
+                <li>Quran Reading & Recitation Skills</li>
+                <li>Discipline and Self-Control</li>
+                <li>Respect and Good Manners (Akhlak)</li>
+            </ul>
+
+            <a href="https://www.facebook.com/kafa.integrasialehsaniah"
+               target="_blank" class="btn">
+               View Facebook 📘
+            </a>
+        </div>
+
+        <div class="edu-card">
+            <img src="images/samtaj.jpg" alt="samtaj picture">
+
+            <h3>SAM Tengku Ampuan Jemaah, Sungai Besar</h3>
+
+            <p><strong>Years:</strong> 2017 – 2022</p>
+            <p><strong>Graduated:</strong> 2022</p>
+            <p><strong>SPM Results:</strong> 6A 3B 1C</p>
+
+            <p><strong>Skills Learned:</strong></p>
+            <ul class="skills-list">
+                <li>Academic Writing Skills</li>
+                <li>Problem Solving</li>
+                <li>Time Management & Discipline</li>
+                <li>Study Skills</li>
+            </ul>
+
+            <a href="https://www.facebook.com/samtajsungaibesar"
+               target="_blank" class="btn">
+               View Facebook 📘
+            </a>
+        </div>
+
+        <div class="edu-card">
+             <img src="images/photouitmrembau.jpg" alt="uitm picture">
+
+             <h3>Universiti Teknologi MARA, Kampus Rembau</h3>
+
+             <p><strong>Years:</strong> 2023 – Present</p>
+             <p><strong>Course:</strong> Diploma in Information Management</p>
+             <p><strong>Achievements:</strong> Dean's list for 2 semesters</p>
+             
+             <p><strong>Skills Learned:</strong></p>
+             <ul class="skills-list">
+                <li>Information Management Skills</li>
+                <li>Academic Writing Skills</li>
+                <li>Communication Skills</li>
+                <li>Critical Thinking</li>
+                <li>Time Management</li>
+            </ul>
+
+            <a href="https://www.facebook.com/UiTMKampusRembau"
+               target="_blank" class="btn">
+               View Facebook 📘
+            </a>
+        </div>
+
+    </div>
+
+    <div class="edu-quote-section">
+    <p>
+        “Education is a lifelong journey whose destination expands as you travel.”
+    </p>
+    <span>- Jim Stovall -</span>
+</div>
+</section>
+
+</body>
+</html>
+
